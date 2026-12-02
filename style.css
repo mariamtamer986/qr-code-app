@@ -1,0 +1,16 @@
+body {
+    background-color: #D5E1EF;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 15px;
+}
+
+.card img {
+    width: 10%;
+    height: 10%;
+    border-radius: 15px;
+}
